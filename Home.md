@@ -8,4 +8,4 @@ Welcome to the Blueprint-Items-Request wiki!
 Note: If you input not a number or number below 1 - the value becomes equal to 1. If it's not an integer - it will be rounded down.
 
 **KNOWN ISSUES**
-• If inventory is opened, request slots will not be visually updated (reopening does visual update), see [FF thread](https://forums.factorio.com/viewtopic.php?f=25&t=31696#p199826)
+* If inventory is opened, request slots will not be visually updated (reopening does visual update), see [FF thread](https://forums.factorio.com/viewtopic.php?f=25&t=31696#p199826)
