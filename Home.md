@@ -6,8 +6,7 @@ Welcome to the Blueprint-Items-Request wiki!
 ![mod GUI](https://github.com/KirillNaumkin/Blueprint-Items-Request/blob/master/graphics/GUI.png)
 
 * Input multiplier if needed (1 by default).
-* Click "=" or "+" button.
-+ ddd
+* Click "=" or "+" button (see tooltips).
 * Wait until your robots bring requested items.
 Note: If you input not a number or number below 1 - the value becomes equal to 1. If it's not an integer - it will be rounded down.
 
